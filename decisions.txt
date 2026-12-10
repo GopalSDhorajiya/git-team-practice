@@ -1,8 +1,8 @@
-Decision 1: kem chho 
-Decision 2 : maja maja
-Decision 2.5: ready halo
-Decision 3: possitive
-Decision 3: negative
+Decision 1: hii
+Decision 2 : hello
+Decision 2.5: how
+Decision 3: are
+Decision 3: you?
 Decision 4 : yagna
 Decision 5 : prince
 Decision 5 : Gopal
