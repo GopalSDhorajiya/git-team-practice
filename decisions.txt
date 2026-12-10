@@ -1,4 +1,4 @@
-Decision 1: denied
+Decision 1: Not Decided
 Decision 2 : not panding
 Decision 3: possitive
 Decision 3: negative
