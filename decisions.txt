@@ -1,7 +1,7 @@
 Decision 1: hii
 Decision 2 : hello
 Decision 2.5: how
-Decision 3: possitive
+Decision 3: are
 Decision 3: negative
 Decision 4 : yagna
 Decision 5 : prince
