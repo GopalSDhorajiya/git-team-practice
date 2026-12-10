@@ -1,5 +1,5 @@
-Project Name: Git Practice
+Project Name: spring-boot api
 
-Status: Not Started
+Status: started
 
-Technology: None
+Technology: java/spring-boot
