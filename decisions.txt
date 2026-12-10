@@ -3,4 +3,4 @@ Decision 2 : not panding
 Decision 3: possitive
 Decision 3: negative
 Decision 4 : yagna
-Decision 5 : yagna2
+Decision 5 : prince
