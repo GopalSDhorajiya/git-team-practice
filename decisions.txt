@@ -1,6 +1,7 @@
-Decision 1: denied
+Decision 1: Not Decided
 Decision 2 : not panding
 Decision 3: possitive
 Decision 3: negative
 Decision 4 : yagna
 Decision 5 : prince
+Decision 5 : Gopal
